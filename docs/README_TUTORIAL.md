@@ -109,10 +109,10 @@ git push -u origin main
    Crescendo v2.1：面向 Nokia 5800 XpressMusic（Symbian^1，Qt 4.7.3）的音乐播放器。安装包内版本号为 2.1.0。
 
    安装顺序：
-   1. 先装 01_必备运行库_qt.sis（已装可跳过）
+   1. 先装 01_qt_runtime.sis（已装可跳过）
    2. 再装主程序，二选一：
-      - 未破解机：02_安装主程序_未破解机_自签名_Crescendo_v2.1.sis
-      - 破解机：  02_安装主程序_破解机_未签名_Crescendo_v2.1.sis
+      - 未破解机：02_crescendo_v2.1_selfsigned.sis
+      - 破解机：  02_crescendo_v2.1_unsigned.sis
 
    音乐文件放 E:\Music 或 E:\Sounds。详细说明见仓库 README。
 
@@ -120,7 +120,11 @@ git push -u origin main
    - @Rain5170：模块编写、功能实现、测试
    - @badgateway-ymck：代码提交、性能优化、UI 设计、Debug
    ```
-5. 把 `Crescendo_v2.1_性能优化版` 文件夹里的三个 `.sis` 文件拖入附件区，等待上传完成后点 **Publish release**。
+5. GitHub 会把中文资源名替换成点号，两个中文主程序包会变成同一个名字而无法同时上传。请把 `Crescendo_v2.1_性能优化版` 文件夹里的三个 `.sis` 各复制一份并改成下面的英文名，再拖入附件区（文件内容不变）：
+   - `01_qt_runtime.sis` ← `01_必备运行库_qt.sis`
+   - `02_crescendo_v2.1_selfsigned.sis` ← `02_安装主程序_未破解机_自签名_Crescendo_v2.1.sis`
+   - `02_crescendo_v2.1_unsigned.sis` ← `02_安装主程序_破解机_未签名_Crescendo_v2.1.sis`
+   等待上传完成后点 **Publish release**。
 
 ## 四、共创署名的几种做法
 
@@ -158,7 +162,8 @@ GitHub 会在提交记录与仓库贡献者列表中同时显示两人。
 ## 五、发布后核对
 
 - README 中的截图与作者头像正常显示
-- 头部徽章显示版本 `v2.1`，贡献者徽章显示 `2`（发布 Release 之后才有数字）
+- 头部徽章显示版本 `v2.1`，贡献者徽章显示 `2`（GitHub 解析联合署名后更新，可能需要几分钟）
+- Release 页面显示三个 `.sis` 附件，文件名与 README 下载表一致
 - 页面右侧 About 栏显示 GPL-2.0 标签
 - 点开提交记录，作者行显示 Rain5170 与 badgateway-ymck 两个头像
 - **Settings → Collaborators** 中 badgateway-ymck 已接受邀请

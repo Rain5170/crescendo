@@ -50,7 +50,7 @@ Pull Request 由维护者审核后合并。
 2. **C++03 标准**。编译参数为 `-std=gnu++98`，不使用 C++11 特性。源文件统一 UTF-8 无 BOM，LF 换行。
 3. **音频路径禁用浮点**。DSP 与解码模块的全部运算须为定点整数，ARM11 没有浮点单元。
 4. **固定能力集**。Symbian 构建只用 `ReadUserData WriteUserData UserEnvironment LocalServices` 四项能力，不新增。
-5. **安装包分离**。Qt 运行库 `01_必备运行库_qt.sis` 不并入主程序 `.sis`。
+5. **安装包分离**。Qt 运行库（Release 中的 `01_qt_runtime.sis`）不并入主程序 `.sis`。
 
 ### 提交流程
 
