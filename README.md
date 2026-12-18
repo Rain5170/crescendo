@@ -13,7 +13,7 @@ Symbian^1 · Qt 4.7.3 · 434 MHz ARM11 · 全定点 DSP
 [![平台](https://img.shields.io/badge/Platform-Symbian%5E1-0e7c7b?style=flat-square)](docs/BUILD.md)
 [![Qt](https://img.shields.io/badge/Qt-4.7.3-41cd52?style=flat-square)](docs/BUILD.md)
 [![贡献](https://img.shields.io/badge/PRs-Welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
-[![贡献者](https://img.shields.io/github/contributors/Rain5170/crescendo?style=flat-square&color=6f42c1)](../../graphs/contributors)
+[![贡献者](https://img.shields.io/badge/contributors-2-6f42c1?style=flat-square)](../../graphs/contributors)
 
 </div>
 

@@ -21,6 +21,8 @@ README 参照 DiscImageStudio 的排版风格，结构如下：
 
 横屏截图用的是 `640x360_metro_dark_coverflow.png` 与 `640x360_walkman_light_moodmap.png`，两张都以宽度 720 显示，在 GitHub 页面上横向铺满。
 
+贡献者徽章写的是固定的 `contributors 2`：GitHub 的 contributors API 只统计提交作者，不统计 `Co-authored-by`，所以动态徽章对当前仓库只会显示 1。作者区仍会列出两位维护者；以后增加维护者时，手动改徽章里的数字。
+
 ## 二、已填入的仓库信息
 
 以下信息已写入文件，推送前无需再改：
@@ -162,7 +164,7 @@ GitHub 会在提交记录与仓库贡献者列表中同时显示两人。
 ## 五、发布后核对
 
 - README 中的截图与作者头像正常显示
-- 头部徽章显示版本 `v2.1`，贡献者徽章显示 `2`（GitHub 解析联合署名后更新，可能需要几分钟）
+- 头部徽章显示版本 `v2.1`，贡献者徽章显示 `2`（GitHub 的 contributors API 不计联合署名，所以该徽章为静态数字）
 - Release 页面显示三个 `.sis` 附件，文件名与 README 下载表一致
 - 页面右侧 About 栏显示 GPL-2.0 标签
 - 点开提交记录，作者行显示 Rain5170 与 badgateway-ymck 两个头像
@@ -186,6 +188,9 @@ GitHub 不再接受账号密码。重新执行 `git push`，在弹窗中用浏�
 
 **中文文件名显示为乱码**
 执行 `git config --global core.quotepath false`，仅影响显示，文件本身不受影响。
+
+**为什么贡献者徽章显示固定的 2？**
+GitHub 的 contributors API 只统计提交作者，不统计 `Co-authored-by`，shields.io 的动态徽章只会显示 1。README 改用静态 `contributors 2`；提交页的联合作者、README 末尾的作者区和 GitHub 的贡献者页仍会显示两人。
 
 **修改 README 后重新推送**
 
