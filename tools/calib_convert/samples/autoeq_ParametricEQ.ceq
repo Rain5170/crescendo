@@ -1,0 +1,11 @@
+# Crescendo CEQ v1
+name: autoeq_ParametricEQ
+preamp: -4.2
+sample_rate: 44100
+
+filter: PK 31 -1.5 1.41
+filter: LSC 105 3.0 0.71
+filter: PK 210 -2.0 1.00
+filter: PK 3200 2.5 2.00
+filter: HSC 10000 -1.0 0.71
+filter: PK 10000 -3.0 3.00

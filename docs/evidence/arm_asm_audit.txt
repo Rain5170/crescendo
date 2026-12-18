@@ -1,0 +1,38 @@
+﻿=== Crescendo v2.1 ARM Machine-Code Audit (GCCE4 -mcpu=arm1136j-s -O3 + ALWAYS_BUILD_AS_ARM) ===
+Objdump: D:\QtSDK\Symbian\tools\gcce4\bin\arm-none-symbianelf-objdump.exe
+BuildDir: D:\QtSDK\Symbian\SDKs\Symbian1Qt473\EPOC32\BUILD\Antigravity-Workspace\crescendo_v21_src\crescendo\CRESCENDO_EXE\GCCE\UREL
+
+--- Biquad.o (10364 bytes) ---
+arm32_insns=1571  thumb16_insns=0  smull=2  smlal=8  smlawb=0  smulwb=0
+  12a0:	e0c54294 	smull	r4, r5, r4, r2
+  12a8:	e0e5409c 	smlal	r4, r5, ip, r0
+  12c0:	e0e5429c 	smlal	r4, r5, ip, r2
+  12d0:	e0e54796 	smlal	r4, r5, r6, r7
+  12d4:	e0e5419c 	smlal	r4, r5, ip, r1
+  135c:	e0c54294 	smull	r4, r5, r4, r2
+
+--- layer3.o (65652 bytes) ---
+arm32_insns=6781  thumb16_insns=0  smull=243  smlal=134  smlawb=0  smulwb=0
+  18:	e0c54399 	smull	r4, r5, r9, r3
+  2c:	e0c98794 	smull	r8, r9, r4, r7
+  4c:	e0c74a96 	smull	r4, r7, r6, sl
+  60:	e0ca4895 	smull	r4, sl, r5, r8
+  74:	e0c8769c 	smull	r7, r8, ip, r6
+  84:	e0c4a793 	smull	sl, r4, r3, r7
+
+--- synth.o (16304 bytes) ---
+arm32_insns=3130  thumb16_insns=0  smull=88  smlal=104  smlawb=0  smulwb=0
+  1444:	e0c54896 	smull	r4, r5, r6, r8
+  1458:	e0c58694 	smull	r8, r5, r4, r6
+  146c:	e0c86495 	smull	r6, r8, r5, r4
+  1488:	e0c65c97 	smull	r5, r6, r7, ip
+  14a4:	e0c7489a 	smull	r4, r7, sl, r8
+  14bc:	e0c84a97 	smull	r4, r8, r7, sl
+
+--- resample.o (25848 bytes) ---
+arm32_insns=4442  thumb16_insns=0  smull=0  smlal=0  smlawb=0  smulwb=4
+  dd4:	e12a03a8 	smulwb	sl, r8, r3
+  dd8:	e12301a7 	smulwb	r3, r7, r1
+  dec:	e12506a2 	smulwb	r5, r2, r6
+  df4:	e1260eac 	smulwb	r6, ip, lr
+

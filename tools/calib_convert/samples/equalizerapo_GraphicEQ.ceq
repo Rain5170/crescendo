@@ -1,0 +1,10 @@
+# Crescendo CEQ v1
+name: equalizerapo_GraphicEQ
+preamp: -6.3
+sample_rate: 44100
+# Fitted 4 PEQ bands from 31 graphic points (max_err=0.14 dB, rms_err=0.06 dB)
+
+filter: PK 40.0106 -2.8 0.56
+filter: PK 1005.56 1.5 0.53
+filter: PK 9690.02 -0.7 0.63
+filter: PK 20000 -0.2 0.13

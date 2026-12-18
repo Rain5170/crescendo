@@ -1,0 +1,2 @@
+﻿DSP_BENCH pipeline=GEQ7+DRE2+HRTF(Room)+Limiter frames=441000 elapsed_ms=31 cpu_pct=0.31%
+

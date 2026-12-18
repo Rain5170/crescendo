@@ -1,0 +1,13 @@
+﻿=== volume ===
+Testing TestVolume
+Totals: 5 passed, 0 failed, 0 skipped
+=== decoders ===
+Testing TestDecoders
+FAIL!  : TestDecoders::testWavBitExact() 'QFile::exists(p16)' returned FALSE. ()
+tst_decoders.cpp(60) : failure location
+FAIL!  : TestDecoders::testMp3SnrAndLameGapless() '!got.isEmpty()' returned FALSE. (cbr)
+tst_decoders.cpp(113) : failure location
+FAIL!  : TestDecoders::testSeekAndResampler() 'fd.open(QLatin1String("E:/crescendo_testdata/decoders/flac_16_44k.flac"))' returned FALSE. ()
+tst_decoders.cpp(170) : failure location
+Totals: 4 passed, 3 failed, 0 skipped
+

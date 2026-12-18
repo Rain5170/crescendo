@@ -1,0 +1,10 @@
+# Generic frequency-response CSV (example, e.g. exported from REW)
+# Two columns: freq(Hz), gain(dB). Header row is optional.
+freq,gain
+100,-4.0
+200,-2.5
+500,-1.0
+1000,0.5
+2000,1.5
+5000,2.0
+10000,0.0

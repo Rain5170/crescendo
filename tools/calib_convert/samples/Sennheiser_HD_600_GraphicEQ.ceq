@@ -1,0 +1,16 @@
+# Crescendo CEQ v1
+name: Sennheiser HD 600 GraphicEQ (AutoEq Rtings B&K 5128)
+preamp: -4.5
+sample_rate: 44100
+# Fitted 10 PEQ bands from 127 graphic points (max_err=0.46 dB, rms_err=0.13 dB)
+
+filter: PK 67.952 2.1 1.48
+filter: PK 78.1676 5.2 0.10
+filter: PK 174.042 -7.0 0.52
+filter: PK 395.111 -1.4 1.20
+filter: PK 1344.31 -3.3 0.55
+filter: PK 3511.45 -3.0 3.18
+filter: PK 4474.72 2.4 5.42
+filter: PK 6453.69 -2.8 10.00
+filter: PK 11062.4 -0.5 1.89
+filter: PK 20000 0.6 0.47

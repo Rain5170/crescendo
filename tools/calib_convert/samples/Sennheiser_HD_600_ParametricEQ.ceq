@@ -1,0 +1,15 @@
+# Crescendo CEQ v1
+name: Sennheiser HD 600 (AutoEq Rtings B&K 5128)
+preamp: -6.1
+sample_rate: 44100
+
+filter: LSC 105 6.1 0.70
+filter: PK 149 -1.4 1.07
+filter: PK 67 1.1 2.95
+filter: PK 3323 -1.7 4.53
+filter: PK 1563 -1.2 2.32
+filter: HSC 10000 1.9 0.70
+filter: PK 4538 3.1 5.93
+filter: PK 627 0.8 2.20
+filter: PK 8224 1.0 3.86
+filter: PK 3672 -1.3 6.00

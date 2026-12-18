@@ -1,0 +1,9 @@
+# Crescendo CEQ v1
+name: Demo Headphone Calibration
+preamp: -4.0
+sample_rate: 44100
+
+filter: LSC 105 3.0 0.70
+filter: PK 210 -2.0 1.20
+filter: PK 3000 2.5 2.00
+filter: HSC 8000 -1.5 0.70

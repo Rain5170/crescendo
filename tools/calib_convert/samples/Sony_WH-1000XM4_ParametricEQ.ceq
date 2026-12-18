@@ -1,0 +1,15 @@
+# Crescendo CEQ v1
+name: Sony WH-1000XM4 (AutoEq Rtings B&K 5128)
+preamp: -6.6
+sample_rate: 44100
+
+filter: LSC 105 -2.9 0.70
+filter: PK 139 -5.3 1.01
+filter: PK 2221 6.3 2.85
+filter: PK 728 2.0 0.70
+filter: PK 66 1.5 1.28
+filter: HSC 10000 2.0 0.70
+filter: PK 8894 -3.2 1.78
+filter: PK 5132 -2.7 6.00
+filter: PK 6359 2.5 5.99
+filter: PK 585 -0.7 3.91

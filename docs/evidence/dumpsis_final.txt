@@ -1,0 +1,111 @@
+﻿=== DUMPSIS SELF-SIGNED (exit=0) ===
+
+File1:!:\sys\bin\Crescendo.exe
+	LocalServices
+	ReadUserData
+	WriteUserData
+	UserEnvironment
+
+File2:!:\resource\apps\Crescendo.rsc
+
+File3:!:\resource\apps\Crescendo.mif
+
+File4:!:\private\10003a3f\import\apps\Crescendo_reg.rsc
+
+Executable1: capabilities matched with the SIS file header capabilities
+
+
+Executable2: capabilities matched with the SIS file header capabilities
+
+
+Executable3: capabilities matched with the SIS file header capabilities
+
+
+Executable4: capabilities matched with the SIS file header capabilities
+
+
+=== DUMPSIS UNSIGNED (exit=0) ===
+
+File1:!:\sys\bin\Crescendo.exe
+	LocalServices
+	ReadUserData
+	WriteUserData
+	UserEnvironment
+
+File2:!:\resource\apps\Crescendo.rsc
+
+File3:!:\resource\apps\Crescendo.mif
+
+File4:!:\private\10003a3f\import\apps\Crescendo_reg.rsc
+
+Executable1: capabilities matched with the SIS file header capabilities
+
+
+Executable2: capabilities matched with the SIS file header capabilities
+
+
+Executable3: capabilities matched with the SIS file header capabilities
+
+
+Executable4: capabilities matched with the SIS file header capabilities
+
+
+=== EXTRACTED PKG (SELF-SIGNED) ===
+&EN
+
+#{"Crescendo"}, (0xe000a7b1), 2, 1, 0, TYPE=SA
+%{"Vendor"}
+:"Vendor"
+
+[0x20022e6d],0, 0, 0 ,{"S60ProductID"}
+
+[0x1028315f],0, 0, 0 ,{"S60ProductID"}
+
+(0x2001e61c),4, 7, 3 ,{"Qt"}
+
+;!:\sys\bin\Crescendo.exe
+; File length 657639 (1295788)
+
+"file0"-"!:\sys\bin\Crescendo.exe", FF, VR
+;!:\resource\apps\Crescendo.rsc
+; File length 71 (102)
+
+"file1"-"!:\resource\apps\Crescendo.rsc", FF, VR
+;!:\resource\apps\Crescendo.mif
+; File length 165 (267)
+
+"file2"-"!:\resource\apps\Crescendo.mif", FF, VR
+;!:\private\10003a3f\import\apps\Crescendo_reg.rsc
+; File length 73 (97)
+
+"file3"-"!:\private\10003a3f\import\apps\Crescendo_reg.rsc", FF
+
+=== EXTRACTED PKG (UNSIGNED) ===
+&EN
+
+#{"Crescendo"}, (0xe000a7b1), 2, 1, 0, TYPE=SA
+%{"Vendor"}
+:"Vendor"
+
+[0x20022e6d],0, 0, 0 ,{"S60ProductID"}
+
+[0x1028315f],0, 0, 0 ,{"S60ProductID"}
+
+(0x2001e61c),4, 7, 3 ,{"Qt"}
+
+;!:\sys\bin\Crescendo.exe
+; File length 657639 (1295788)
+
+"file0"-"!:\sys\bin\Crescendo.exe", FF, VR
+;!:\resource\apps\Crescendo.rsc
+; File length 71 (102)
+
+"file1"-"!:\resource\apps\Crescendo.rsc", FF, VR
+;!:\resource\apps\Crescendo.mif
+; File length 165 (267)
+
+"file2"-"!:\resource\apps\Crescendo.mif", FF, VR
+;!:\private\10003a3f\import\apps\Crescendo_reg.rsc
+; File length 73 (97)
+
+"file3"-"!:\private\10003a3f\import\apps\Crescendo_reg.rsc", FF

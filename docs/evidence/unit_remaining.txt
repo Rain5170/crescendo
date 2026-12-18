@@ -1,0 +1,37 @@
+﻿=== dsp (exit 1) ===
+Testing TestDsp
+QDEBUG : TestDsp::testBiquad30PointResponse() Biquad case 0 maxErr=0.0895 dB
+QDEBUG : TestDsp::testBiquad30PointResponse() Biquad case 1 maxErr=0.0962 dB
+QDEBUG : TestDsp::testBiquad30PointResponse() Biquad case 2 maxErr=0.0958 dB
+QDEBUG : TestDsp::testBiquad30PointResponse() Biquad case 3 maxErr=0.0907 dB
+FAIL!  : TestDsp::testCalibrationParser() 'cal.loadFile(sampleDir + QLatin1String("/Sennheiser_HD_600_ParametricEQ.txt"), &err)' returned FALSE. ()
+tst_dsp.cpp(163) : failure location
+Totals: 7 passed, 1 failed, 0 skipped
+=== engine (exit 1) ===
+Testing TestEngine
+FAIL!  : TestEngine::testCorruptSkipAndSessionRestore() 'eng2.restoreSession()' returned FALSE. ()
+tst_engine.cpp(74) : failure location
+Totals: 3 passed, 1 failed, 0 skipped
+=== tags (exit 3) ===
+Testing TestTags
+FAIL!  : TestTags::testId3GbkUtf8Utf16BigApic() 'TagReader::readTrack(dir + QLatin1String("id3v1_gbk.mp3"), ti)' returned FALSE. ()
+tst_tags.cpp(33) : failure location
+FAIL!  : TestTags::testFlacMp4ApeAndFilename() 'TagReader::readTrack(dir + QLatin1String("flac_vc_cover.flac"), ti, &cov)' returned FALSE. ()
+tst_tags.cpp(66) : failure location
+FAIL!  : TestTags::testCueLrcM3u() Compared values are not the same
+   Actual (cue.size()): 0
+   Expected (3): 3
+tst_tags.cpp(91) : failure location
+Totals: 2 passed, 3 failed, 0 skipped
+=== library (exit 2) ===
+Testing TestLibrary
+QDEBUG : TestLibrary::testScan1000AndIncremental() 1000-track cold scan ms: 0 tracks: 0 
+FAIL!  : TestLibrary::testScan1000AndIncremental() 'idx.trackCount() >= 1003' returned FALSE. ()
+tst_library.cpp(88) : failure location
+FAIL!  : TestLibrary::testStatsFlushAndCancel() Compared values are not the same
+   Actual (spy.at(0).at(0).toBool()): 0
+   Expected (true): 1
+tst_library.cpp(167) : failure location
+QDEBUG : TestLibrary::testMoodJobLowBpm() 90 BPM arousal: 518 150 BPM arousal: 627 
+Totals: 3 passed, 2 failed, 0 skipped
+

@@ -1,0 +1,12 @@
+# Crescendo CEQ v1
+name: generic_freq_gain
+preamp: 0.0
+sample_rate: 44100
+# Fitted 6 PEQ bands from 7 graphic points (max_err=0.10 dB, rms_err=0.03 dB)
+
+filter: PK 98.8968 -0.6 1.16
+filter: PK 300.909 1.6 0.48
+filter: LSC 590.734 -4.0 0.59
+filter: PK 3303.56 1.7 0.37
+filter: PK 4985.38 0.5 2.06
+filter: PK 10083.5 -0.6 1.14
