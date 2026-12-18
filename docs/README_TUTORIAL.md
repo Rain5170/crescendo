@@ -8,7 +8,7 @@ README 参照 DiscImageStudio 的排版风格，结构如下：
 
 | 区块 | 内容 | 位置 |
 | --- | --- | --- |
-| 头部 | 居中图标、标题、一句话定位、六个徽章 | 文件开头 |
+| 头部 | 居中图标、标题、一句话定位、七个徽章 | 文件开头 |
 | 这是什么 | 两段背景介绍 + 五行功能表 | 徽章下方 |
 | 界面 | Cover Flow 与情绪地图各一张横屏大图，四张竖屏小图，折叠区八张 | 中部 |
 | 下载与安装 | 三行安装表 | 界面之后 |
@@ -22,6 +22,8 @@ README 参照 DiscImageStudio 的排版风格，结构如下：
 横屏截图用的是 `640x360_metro_dark_coverflow.png` 与 `640x360_walkman_light_moodmap.png`，两张都以宽度 720 显示，在 GitHub 页面上横向铺满。
 
 贡献者徽章写的是固定的 `contributors 2`：GitHub 的 contributors API 只统计提交作者，不统计 `Co-authored-by`，所以动态徽章对当前仓库只会显示 1。作者区仍会列出两位维护者；以后增加维护者时，手动改徽章里的数字。
+
+最后一枚紫色 `Vibe Coding` 徽章用来标注项目的开发方式，链接到 GitHub 的 [vibe-coding 话题页](https://github.com/topics/vibe-coding)；仓库 About 的 Topics 中也已加入 `vibe-coding`。
 
 ## 二、已填入的仓库信息
 
@@ -164,6 +166,7 @@ GitHub 会在提交记录与仓库贡献者列表中同时显示两人。
 ## 五、发布后核对
 
 - README 中的截图与作者头像正常显示
+- 头部 Vibe Coding 徽章正常显示，About 的 Topics 包含 `vibe-coding`
 - 头部徽章显示版本 `v2.1`，贡献者徽章显示 `2`（GitHub 的 contributors API 不计联合署名，所以该徽章为静态数字）
 - Release 页面显示三个 `.sis` 附件，文件名与 README 下载表一致
 - 页面右侧 About 栏显示 GPL-2.0 标签
@@ -174,7 +177,7 @@ GitHub 会在提交记录与仓库贡献者列表中同时显示两人。
 
 ## 六、可选的后续完善
 
-- **About 栏**：点齿轮图标，Topics 填 `symbian`、`nokia`、`qt4`、`music-player`、`dsp`、`arm11`
+- **About 栏**：简介和 Topics 已设置（`symbian`、`nokia-5800`、`qt`、`music-player`、`embedded`、`dsp`、`vibe-coding`）；以后需要调整时点齿轮图标修改
 - **Social preview**：Settings → General → Social preview 上传一张 1280×640 的横图，分享链接时显示预览卡片
 - **Star History**：DiscImageStudio 底部的星标曲线图来自 <https://www.star-history.com>，仓库积累一定星标后可加入 README
 
